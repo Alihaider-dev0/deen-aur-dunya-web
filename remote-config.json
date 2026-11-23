@@ -1,11 +1,11 @@
 {
   "format": "signed-v1",
   "kid": "rc1",
-  "payload": "eyJzY2hlbWEiOjEsInZlcnNpb24iOjEsInVwZGF0ZWRfYXQiOiIyMDI2LTEwLTI0IiwiZmVhdHVyZXMiOnsibG9naW4iOmZhbHNlfSwiaGlqcmkiOnsiZGVmYXVsdF9hZGp1c3QiOjAsImJ5X2NvdW50cnkiOnsiSU4iOjAsIlBLIjowLCJCRCI6MCwiTlAiOjAsIkxLIjowfSwibm90ZSI6IkRheXMgYWRkZWQgdG8gdGhlIFVtbSBhbC1RdXJhIGRhdGUuIFNldCBhZnRlciB0aGUgbG9jYWwgaGlsYWwgY29tbWl0dGVlIGFubm91bmNlbWVudCAoc2VlIGRvY3MvTUFJTlRFTkFOQ0UubWQpLiJ9fQ==",
-  "sig": "aWccbTb/74p0y9/Mtp2ZSeb0fz0ttDSeOmUXvRTMKJuth2ub85SS5FXeH3DWIA0i8GbtQMzD2xm7JGEe+cOsDw==",
+  "payload": "eyJzY2hlbWEiOjEsInZlcnNpb24iOjIsInVwZGF0ZWRfYXQiOiIyMDI2LTExLTE5IiwiZmVhdHVyZXMiOnsibG9naW4iOnRydWV9LCJoaWpyaSI6eyJkZWZhdWx0X2FkanVzdCI6MCwiYnlfY291bnRyeSI6eyJJTiI6MCwiUEsiOjAsIkJEIjowLCJOUCI6MCwiTEsiOjB9LCJub3RlIjoiRGF5cyBhZGRlZCB0byB0aGUgVW1tIGFsLVF1cmEgZGF0ZS4gU2V0IGFmdGVyIHRoZSBsb2NhbCBoaWxhbCBjb21taXR0ZWUgYW5ub3VuY2VtZW50IChzZWUgZG9jcy9NQUlOVEVOQU5DRS5tZCkuIn19",
+  "sig": "qQZBSAbQs3OR+ac9fEWHGSQWdFk9ik4hpNF7qagr4WgSe+vkST+GT6ZDBo5A5qsPvxhaXVmcaPuoEfqqUGViBg==",
   "schema": 1,
   "features": {
-    "login": false
+    "login": true
   },
   "hijri": {
     "default_adjust": 0,
