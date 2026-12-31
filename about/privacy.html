@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy policy — Deen aur Dunya</title>
-  <meta name="description" content="What Deen aur Dunya keeps on your phone, what can leave it and why, and how to delete your data and account.">
+  <title>Privacy policy — Masihi Darul Ilm</title>
+  <meta name="description" content="What Masihi Darul Ilm keeps on your phone, what can leave it and why, and how to delete your data and account.">
   <link rel="canonical" href="https://alihaider-dev0.github.io/deen-aur-dunya-web/about/privacy.html">
   <link rel="stylesheet" href="site.css">
   <link rel="icon" href="icon-192.png">
@@ -14,18 +14,18 @@
 <div class="wrap">
   <header class="site">
     <img src="icon-192.png" alt="" width="44" height="44">
-    <a href="index.html">Deen aur Dunya</a>
+    <a href="index.html">Masihi Darul Ilm</a>
     <nav class="site"><a href="privacy.html">Privacy</a><a href="delete-account.html">Delete account</a></nav>
   </header>
 
   <h1>Privacy policy</h1>
-  <p class="lead">Deen aur Dunya is a Quran, namaz and study app. It works offline. Most of what you do in it never leaves your phone.</p>
-  <p>Last updated: 24 October 2026 · Contact: <span class="mono">deeenaurdunya@gmail.com</span></p>
+  <p class="lead">Masihi Darul Ilm is a Quran, namaz and study app. It works offline. Most of what you do in it never leaves your phone.</p>
+  <p>Last updated: 31 December 2026 · Contact: <span class="mono">deeenaurdunya@gmail.com</span></p>
 
   <h2>1. What stays on your phone only</h2>
   <ul>
     <li><strong>Kept only on your phone:</strong> your namaz record, qaza and tasbih counts; Quran reading position, bookmarks, reading minutes and khatm plan; study subjects, sessions, notes and timetable; your settings.</li>
-    <li><strong>Your city and GPS location</strong> are used on the phone to calculate prayer times and the Qibla direction. They are not sent to us.</li>
+    <li><strong>Your city and approximate location</strong> are used on the phone to calculate prayer times and the Qibla direction. They are not sent to us.</li>
     <li><strong>No cloud backup:</strong> the app turns off Android cloud backup and phone-to-phone transfer for its data.</li>
     <li><strong>Moving to a new phone:</strong> use Settings → "Copy my data" and "Restore my data".</li>
   </ul>
@@ -33,19 +33,23 @@
   <h2>2. What can leave your phone, and why</h2>
   <div class="card">
     <h3>Optional account (e-mail login)</h3>
-    <p>If you choose to sign in, your e-mail address is used to send you a one-time code and to identify your account. It is stored by our login provider, Supabase (servers in Mumbai, India). Your namaz, Quran and study records are <strong>not</strong> uploaded.</p>
+    <p>If you choose to sign in, your e-mail address is used to send you a one-time code and to identify your account. The address and an account number are stored by our login provider, Supabase (servers in Mumbai, India), with a login log (e-mail, IP address, time). Your namaz, Quran and study records are <strong>not</strong> uploaded.</p>
   </div>
   <div class="card">
     <h3>Crash reports (optional)</h3>
-    <p>If the app breaks, a report may be sent so we can fix it. It contains the error type and message, where in the code it happened, the app version, the screen name, the app language and basic device details (phone model, Android version, free memory and storage). It also carries a random installation number made for crash reports; this is not your advertising ID. Before an error from the app itself is reported, e-mail addresses, web addresses, numbers, quoted text and non-English text are removed from its message. A crash inside Android or a plugin is reported as Android records it. Reports are not meant to carry your namaz, Quran or study records, your e-mail or your location. They are processed by Google Firebase Crashlytics. You can turn this off at any time: Settings → Privacy → "Send crash reports". Turning it off also deletes reports still waiting on the phone.</p>
+    <p>Only versions of the app that show the switch "Send crash reports" under Settings → Privacy can send these. If the app breaks, a report may be sent so we can fix it. It contains the error type and message, where in the code it happened, the app version, the screen name, the app language and basic device details (phone model, Android version, free memory and storage). It also carries a random installation number made for crash reports; this is not your advertising ID. Before an error from the app itself is reported, e-mail addresses, web addresses, numbers, quoted text and non-English text are removed from its message. A crash inside Android or a plugin is reported as Android records it. Reports are not meant to carry your namaz, Quran or study records, your e-mail or your location. They are processed by Google Firebase Crashlytics. You can turn this off at any time: Settings → Privacy → "Send crash reports". Turning it off also deletes reports still waiting on the phone.</p>
   </div>
   <div class="card">
     <h3>Quran recitation audio</h3>
-    <p>Recitation is streamed from everyayah.com when you press play. That site receives your IP address, like any website you visit.</p>
+    <p>Recitation is streamed from everyayah.com when you press play, or downloaded from there when you ask for it. That site receives your IP address, like any website you visit.</p>
+  </div>
+  <div class="card">
+    <h3>Books read online</h3>
+    <p>Some books open as scanned pages. Each page is loaded from archive.org when you open it, so that site receives your IP address and the page you asked for. Hadith books marked "read online" are fetched from Sunnah.com through our server, which is told which book and hadith to fetch. Your namaz, Quran and study records are not part of either request.</p>
   </div>
   <div class="card">
     <h3>App settings file</h3>
-    <p>The app downloads a small, signed settings file from our website (the Hijri date adjustment and whether the optional account is open). No personal data is sent.</p>
+    <p>When you open the app it looks for a small, signed settings file (the Hijri date adjustment and whether the optional account is open), first on our server at Supabase, then on our website at GitHub Pages. No personal data is sent; both receive your IP address, like any website you visit.</p>
   </div>
 
   <h2>3. What we never do</h2>
@@ -61,7 +65,7 @@
     <table>
       <thead><tr><th>Permission</th><th>Why</th></tr></thead>
       <tbody>
-        <tr><td>Location (only when you tap "Use GPS")</td><td>Find your city for prayer times</td></tr>
+        <tr><td>Approximate location (only when you tap "Use GPS")</td><td>Find your city for prayer times</td></tr>
         <tr><td>Notifications</td><td>Prayer and study reminders</td></tr>
         <tr><td>Alarms &amp; reminders</td><td>Reminders on time</td></tr>
         <tr><td>Do Not Disturb access (only if you turn on "silent during namaz")</td><td>Silence the phone during namaz</td></tr>
@@ -94,7 +98,7 @@
   <h2>9. Changes and contact</h2>
   <p>We will update this page when the app changes what it collects, and change the date above. Questions or requests: <span class="mono">deeenaurdunya@gmail.com</span>.</p>
 
-  <footer class="site">Deen aur Dunya · <a href="index.html">Home</a> · <a href="delete-account.html">Delete your account</a> · Contact: <span class="mono">deeenaurdunya@gmail.com</span></footer>
+  <footer class="site">Masihi Darul Ilm · <a href="index.html">Home</a> · <a href="delete-account.html">Delete your account</a> · Contact: <span class="mono">deeenaurdunya@gmail.com</span></footer>
 </div>
 </body>
 </html>
